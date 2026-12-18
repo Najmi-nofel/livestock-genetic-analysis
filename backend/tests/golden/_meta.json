@@ -1,0 +1,12 @@
+{
+  "v1_commit": "f0bf3708c0434c739325673c0485deb192f1e966",
+  "input": "data/demo.csv",
+  "input_sha256": "ab386c713418bca8a503af6e55233e39f0f3a441b641b767549dbf0397832536",
+  "n_rows": 600,
+  "faktor": "sire",
+  "traits": [
+    "birth_weight",
+    "weaning_weight",
+    "average_daily_gain"
+  ]
+}

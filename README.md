@@ -11,11 +11,11 @@ Ini adalah penulisan ulang dari [versi lama](https://github.com/Najmi-nofel/heri
 
 ## Teknologi
 
-| Bagian   | Pilihan                                           |
-| -------- | ------------------------------------------------- |
-| Frontend | Next.js, TypeScript, Tailwind CSS                 |
-| Backend  | FastAPI, pandas, NumPy                            |
-| Kualitas | Ruff, pytest, ESLint, GitHub Actions              |
+| Bagian   | Pilihan                              |
+| -------- | ------------------------------------ |
+| Frontend | Next.js, TypeScript, Tailwind CSS    |
+| Backend  | FastAPI, pandas, NumPy               |
+| Kualitas | Ruff, pytest, ESLint, GitHub Actions |
 
 ## Struktur
 
@@ -59,7 +59,7 @@ npm run lint
 
 ## Roadmap
 
-- [ ] M0: setup repo, lint, CI
+- [v] M0: setup repo, lint, CI
 - [ ] M1: golden data dari versi lama
 - [ ] M2: porting rumus ke Python
 - [ ] M3: API backend

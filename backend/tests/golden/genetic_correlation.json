@@ -1,0 +1,27 @@
+{
+  "correlations": {
+    "birth_weight": {
+      "birth_weight": 1,
+      "weaning_weight": 0.6992244861339127,
+      "average_daily_gain": 0.5295573364149606
+    },
+    "weaning_weight": {
+      "birth_weight": 0.6992244861339127,
+      "weaning_weight": 1,
+      "average_daily_gain": 0.9767124876049254
+    },
+    "average_daily_gain": {
+      "birth_weight": 0.5295573364149606,
+      "weaning_weight": 0.9767124876049254,
+      "average_daily_gain": 1
+    }
+  },
+  "ragamFaktor": {
+    "birth_weight": 0.0212615768104549,
+    "weaning_weight": 0.33235431866871024,
+    "average_daily_gain": 0.000023605983538992835
+  },
+  "k": 23.079905330778768,
+  "sireCount": 20,
+  "totalRecords": 467
+}
