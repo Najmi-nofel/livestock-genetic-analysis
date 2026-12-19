@@ -1,6 +1,6 @@
 <!-- jawaban alur /health -->
 
-jadi main akan memanggil route yang di registrasikan taitu route /heath dengan fungsi health() dengan method get. jadi saat dipanggil oleh client maka fnugsi aka teranggil dan mengirim response return dari fungsi health tersebut.
+jadi main akan memanggil route yang di registrasikan yaitu route /heath dengan fungsi health() dengan method get. jadi saat dipanggil oleh client maka fungsi aka terpanggil dan mengirim response return dari fungsi health tersebut.
 
 <!-- jawaban uv.lock -->
 
@@ -47,3 +47,15 @@ Jawaban di atas sudah menangkap intinya. Bagian di bawah ini melengkapi yang kur
 ### Catatan penulisan
 
 Ada beberapa salah ketik di jawaban asli (`taitu`, `/heath`, `fnugsi`, `aka teranggil`, `cl` yang maksudnya CI). Perbaiki kalau mau, karena log ini akan dibaca ulang saat Anda menjelaskan proyek ke dosen atau recruiter.
+
+<!-- jawaban terkait descriptive_analytics dll -->
+
+karena supaya mengerjakan 1 tugas saja, tidak memperdulikan datanya dari mana entah excel, sheet atau csv. data bebas datang dari mana saja. serta lebih mudah diuji karna tugasnya hanya menghitung saja. data hanya dibaca sekali lalu disimpan di memory dan diminta saat route meminta datanya, sehingga data yang dipakai adala data yang dibaca pertama diawal.
+
+<!-- heritability -->
+
+1. pejantan memerleukan data anak seperti count anak perpejantan, sum sifat anak per pejantan, sehingga prlu di groupby dengan pejantan ('sire') terlebih dahulu dan masing masing pejantan memiliki nilai (count, sum, dll) yang berbeda beda.
+
+2. k adalah jumlah anak perpejantan, masalahnya data ternak hampir selalu tidak seimbang. antar pejantan memiliki jumlah anak yang berbeda, kecuali di sampel dan masing-masing pejantan hany diambil 10 anak, maka k=10. tapi jika tidak maka perlu memakai rumus seperli yang ada di heritability v1.
+
+3. karena sebaran nya terlalu luas sehingga jadi jomplang dan terjadi karena banyak faktor, mungkin karena jumlah anak perpejantan terendah = 3 dan tertinggi = 81, atau banyak lagi. tapi jika bernilai negatif maka hasilnya akan kacau karena heritabilitas itu persentase maka nilainya dari 0 - 1, gamungkin 0< dan gamungkin >1, artinya persebaranya terlalu luas dan data mentah kacau atau ada kesalahan input seperti bobot 2.89 kg menjadi 28.9 kg. dan perhitunga lebih baik dihentikan dengan return value string untuk menginformasi supaya user tahu alasan tidak terhitung apa.

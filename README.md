@@ -59,8 +59,8 @@ npm run lint
 
 ## Roadmap
 
-- [v] M0: setup repo, lint, CI
-- [ ] M1: golden data dari versi lama
+- [x] M0: setup repo, lint, CI
+- [x] M1: golden data dari versi lama
 - [ ] M2: porting rumus ke Python
 - [ ] M3: API backend
 - [ ] M4: kerangka frontend
